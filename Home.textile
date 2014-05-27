@@ -1,7 +1,5 @@
 Welcome to the PowerServer wiki!
 
-"Commands":https://github.com/Poweruser/PowerServer/wiki/Commands
-
-"Settings":https://github.com/Poweruser/PowerServer/wiki/Settings
-
-"Starting the server...":https://github.com/Poweruser/PowerServer/wiki/Starting-the-server
+**["Commands":https://github.com/Poweruser/PowerServer/wiki/Commands]**
+**["Settings":https://github.com/Poweruser/PowerServer/wiki/Settings]**
+**["Starting the server...":https://github.com/Poweruser/PowerServer/wiki/Starting-the-server]**
