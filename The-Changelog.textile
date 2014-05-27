@@ -1,0 +1,4 @@
+*+Version 1.0beta:+* (27. May 2014)
+
+First public release
+If you wish to know what happend before that, please refer here: ["to the commit log before that version":https://github.com/Poweruser/PowerServer/commits/1.0]
