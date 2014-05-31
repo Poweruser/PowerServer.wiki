@@ -1,3 +1,8 @@
+*+Changes from 1.0beta to 1.0.2beta:+* (31. May 2014)
+
+* fixed: the heartbeats from the game servers were not properly broadcasted to the other master servers
+* fixed: Java 6 compatibility, removed the usage of the class StandardCharsets, which was added in Java 7
+
 *+Version 1.0beta:+* (27. May 2014)
 
 First public release
