@@ -1,3 +1,15 @@
+*+Changes from 1.0.2beta to 1.0.3beta:+* (in progress...)
+
+* changed: Detection of UDP packet spam: PowerServer does not count the number of packets from the hosts anymore when the input queue is spammed, to figure out who the spammer is. Instead the speed is monitored at which the packets from the different hosts are received. Hosts that violate the configured speed limit too often, get a temporary ban and their packets are ignored.
+* added: If a master server address is set as offline on the master server list, it is removed from the programs master server list during the master server list update
+* added: Line wrapping for the text area of the gui
+* added: Context menu for the text area of the gui, which makes it more convenient to copy selected text from it. Note that was possible before too with the key combination: CTRL + C
+* added: Several new settings. Please check the wiki page ["Settings":https://github.com/Poweruser/PowerServer/wiki/Settings] to find out what each of them does/is responsible for.
+These are: queryServersOnHeartbeat, maximumServerTimeout, maximumSendViolations, allowedMinimumSendInterval, tempBanDuration. 
+
+
+
+
 *+Changes from 1.0beta to 1.0.2beta:+* (31. May 2014)
 
 * fixed: the heartbeats from the game servers were not properly broadcasted to the other master servers
