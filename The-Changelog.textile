@@ -5,7 +5,7 @@
 * added: Line wrapping for the text area of the gui
 * added: Context menu for the text area of the gui, which makes it more convenient to copy selected text from it. Note that was possible before too with the key combination: CTRL + C
 * added: Several new settings. Please check the wiki page ["Settings":https://github.com/Poweruser/PowerServer/wiki/Settings] to find out what each of them does/is responsible for.
-These are: queryServersOnHeartbeat, maximumServerTimeout, maximumSendViolations, allowedMinimumSendInterval, tempBanDuration. 
+These are: queryServersOnHeartbeat, maximumServerTimeout, maximumSendViolations, allowedMinimumSendInterval, tempBanDuration, connectionLimitPerClient.
 
 
 
