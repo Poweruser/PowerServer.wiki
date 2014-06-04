@@ -9,6 +9,7 @@ The default settings.cfg of PowerServer:
 
      maximumSendViolations = 50
      allowedMinimumSendInterval = 250
+     connectionLimitPerClient = 2
      tempBanDuration = 15      
 
      [SupportedGames]      
@@ -28,7 +29,7 @@ Value type: Boolean (true/false)
         
 
 `masterserverlistsdownloadinterval`                           
-Value type: Integer (minimum: 1)             
+Value type: Integer (minimum: 1), time interval in hours             
 This setting defines the interval in hours, in which the master server list will be redownloaded and the master server domains re-resolved to update their IPs, in case there was a IP change for one of them.
         
 
@@ -48,19 +49,23 @@ When this setting is enabled, a status query is sent to the game server every ti
 * the server stopped sending heartbeats, then the master server checks for a short time if it still replies by sending back 
 
 `maximumServerTimeout`          
-Value type: Integer (minimum: 20)             
+Value type: Integer (minimum: 20), time duration in minutes             
 This setting defines the maximum amount of time a server can not send heartbeats and not reply to queries, before it is removed from the server list. 15 minutes after the last received heartbeat/heartbeat broadcast, the master server will start sending 5 queries that are evenly spread over the course of the remaining timeout time.
 
 `allowedMinimumSendInterval`            
-Value type: Integer                   
+Value type: Integer, time interval in milliseconds                   
 This setting defines the minimal time interval (in milliseconds) between incoming UDP messages from distinct hosts, that can be considered as normal operation. Is the time between two messages lower than the specified interval, it is counted as a violation for that host. If a host obtains more violations than set in the setting `maximumSendViolations`, a temporary ban is issued for this host and all following udp messages from that host are ignored, until the ban is lifted.
 
 `maximumSendViolations`                             
-Value type: Integer              
+Value type: Integer, violations count              
 This setting defines the maximum violations of the minimum send interval (defined in `allowedMinimumSendInterval`) a host can get, before receiving a temporary ban. Do not set this barrier too low, as it might hit some legit game servers as well, when there is much traffic.
 
+`connectionLimitPerClient`            
+Value type: Integer, connection count          
+The maximum number of simultaneously open TCP connections a client may have. If this limit is exceeded by a client, it receives a temporary ban for the duration set in `tempBanDuration`
+
 `tempBanDuration`            
-Value type: Integer                      
+Value type: Integer, time duration in minutes                      
 This setting defines the duration (in minutes) of a temporary ban. When that duration is passed, the ban is lifted, and messages from the once banned host may be received and processed again.
 
 ## Section: [SupportedGames]
