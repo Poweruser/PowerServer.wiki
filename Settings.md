@@ -9,7 +9,7 @@ The default settings.cfg of PowerServer:
 
      maximumSendViolations = 50
      allowedMinimumSendInterval = 250
-     connectionLimitPerClient = 2
+     connectionLimitPerClient = 4
      tempBanDuration = 15      
 
      [SupportedGames]      
