@@ -3,6 +3,7 @@
 * fixed: the TCP connection limit per client was not enforced
 * changed: Detection of UDP packet spam: PowerServer does not count the number of packets from the hosts anymore when the input queue is spammed, to figure out who the spammer is. Instead the speed is monitored at which the packets from the different hosts are received. Hosts that violate the configured speed limit too often, get a temporary ban and their packets are ignored.
 * added: Support for the in-game server browser of Arma:CWA (and very likely all other games that use the same algorithm). This was done by adding a EncType2 server list encoder for the games that use that algorithm for decoding the server list they receive from GameSpy's master server. 
+* added: A security manager that restricts the application's access to only certain system resources. The ones that are allowed are listed in the new file PowerServer.policy. If this file does not exist in the working directory of the application at start, then the security manager is disabled and the application operates just like v1.0.2beta did. If you get any SecurityExceptions, please report them.
 * added: If a master server address is set as offline on the master server list, it is removed from the programs master server list during the master server list update
 * added: Line wrapping for the text area of the gui
 * added: Context menu for the text area of the gui, which makes it more convenient to copy selected text from it. Note that was possible before too with the key combination: CTRL + C
