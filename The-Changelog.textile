@@ -1,4 +1,4 @@
-*+Changes from 1.0.2beta to 1.1beta:+* (in progress...)
+*+Changes from 1.0.2beta to 1.1:+* (10. June 2014)
 
 * fixed: the TCP connection limit per client was not enforced
 * changed: Detection of UDP packet spam: PowerServer does not count the number of packets from the hosts anymore when the input queue is spammed, to figure out who the spammer is. Instead the speed is monitored at which the packets from the different hosts are received. Hosts that violate the configured speed limit too often, get a temporary ban and their packets are ignored.
