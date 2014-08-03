@@ -1,4 +1,4 @@
-*+Changes from 1.1 to 1.1.1:+* (in progress ...)
+*+Changes from 1.1 to 1.1.1:+* (3. August 2014)
 
 * fixed: handling of multi-part query answers
 * changed: moved some log messages to a different log level
