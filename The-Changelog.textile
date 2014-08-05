@@ -1,3 +1,10 @@
+*+Changes from 1.1 to 1.1.1:+* (3. August 2014)
+
+* fixed: handling of multi-part query answers
+* changed: moved some log messages to a different log level
+* added: new command 'addserver' to manually add servers that do not report to the masterserver themselves for whatever reason. current example: servers that still report to GameSpy and haven't switched yet
+* added: auto-scrolling of the gui's text area
+
 *+Changes from 1.0.2beta to 1.1:+* (10. June 2014)
 
 * fixed: the TCP connection limit per client was not enforced
