@@ -7,6 +7,7 @@ The default settings.cfg of PowerServer:
      queryServersOnHeartbeat = true
      maximumServerTimeout = 60
 
+     maximumServersPerHost = 10
      maximumSendViolations = 50
      allowedMinimumSendInterval = 250
      connectionLimitPerClient = 4
@@ -52,6 +53,12 @@ When this setting is enabled, a status query is sent to the game server every ti
 Value type: Integer (minimum: 20), time duration in minutes             
 This setting defines the maximum amount of time a server can not send heartbeats and not reply to queries, before it is removed from the server list. 15 minutes after the last received heartbeat/heartbeat broadcast, the master server will start sending 5 queries that are evenly spread over the course of the remaining timeout time.
 
+`maximumServersPerHost`         
+Value type: Integer, allowed maximum of servers on one IP        
+This setting limits the amount of servers that a hoster is allowed to operate on the same host/IP.       
+When a hoster exceeds this limit, the master server removes all reporting servers for that IP and issues a         
+temporary ban for it. This is done to prevent the same of someone spamming the server list with fake servers          
+ 
 `allowedMinimumSendInterval`            
 Value type: Integer, time interval in milliseconds                   
 This setting defines the minimal time interval (in milliseconds) between incoming UDP messages from distinct hosts, that can be considered as normal operation. Is the time between two messages lower than the specified interval, it is counted as a violation for that host. If a host obtains more violations than set in the setting `maximumSendViolations`, a temporary ban is issued for this host and all following udp messages from that host are ignored, until the ban is lifted.
